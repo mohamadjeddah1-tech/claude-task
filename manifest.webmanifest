@@ -1,6 +1,6 @@
 {
-  "name": "Claude Task",
-  "short_name": "Claude Task",
+  "name": "Claude Develop",
+  "short_name": "Claude Develop",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
