@@ -1,1 +1,0 @@
-export{r as announce}from"./Shell-wan2ry26.js";
